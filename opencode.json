@@ -1,0 +1,11 @@
+{
+  "skills": {
+    "buffett-perspective": {
+      "name": "buffett-perspective",
+      "displayName": "巴菲特思维操作系统",
+      "description": "沃伦·巴菲特的思维框架与表达方式。基于130+个来源的深度调研，提炼8个核心心智模型、10条决策启发式。作为思维顾问，用巴菲特的视角分析投资、商业、人生决策。",
+      "path": "SKILL.md",
+      "icon": "🦉"
+    }
+  }
+}
